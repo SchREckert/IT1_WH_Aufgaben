@@ -1,0 +1,1 @@
+public static class ArrayTasks { public static int Sum(int[] v)=>v.Length; }

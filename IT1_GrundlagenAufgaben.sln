@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IT1_GrundlagenAufgaben", "src/IT1_GrundlagenAufgaben/IT1_GrundlagenAufgaben.csproj", "{73135AF8-32C4-4921-B49A-071AB273E030}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IT1_GrundlagenAufgaben.Tests", "tests/IT1_GrundlagenAufgaben.Tests/IT1_GrundlagenAufgaben.Tests.csproj", "{9467203E-3451-46EE-B241-2A2395F71ED9}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {73135AF8-32C4-4921-B49A-071AB273E030}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {73135AF8-32C4-4921-B49A-071AB273E030}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {73135AF8-32C4-4921-B49A-071AB273E030}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {73135AF8-32C4-4921-B49A-071AB273E030}.Release|Any CPU.Build.0 = Release|Any CPU
+        {9467203E-3451-46EE-B241-2A2395F71ED9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {9467203E-3451-46EE-B241-2A2395F71ED9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {9467203E-3451-46EE-B241-2A2395F71ED9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {9467203E-3451-46EE-B241-2A2395F71ED9}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal
